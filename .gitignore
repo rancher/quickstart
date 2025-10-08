@@ -1,6 +1,9 @@
 # Local .terraform directories
 **/.terraform/*
 
+# .tfplan files
+*.tfplan
+
 # .tfstate files
 *.tfstate
 *.tfstate.*
@@ -10,6 +13,7 @@ crash.log
 
 # terraform.tvars
 terraform.tfvars
+terraform.tfvars.swp
 
 # known files created by terraform modules
 id_rsa*
@@ -22,5 +26,5 @@ vagrant/local_config.yaml
 # MacOS junk
 .DS_Store
 
-# Terraform plan files
-*.tfplan
+
+
