@@ -11,6 +11,12 @@ variable "hcloud_location" {
   default     = "fsn1"
 }
 
+variable "hcloud_image" {
+  type        = string
+  description = "Hetzner image used for all instances"
+  default     = "ubuntu-24.04"
+}
+
 variable "prefix" {
   type        = string
   description = "Prefix added to names of all resources"
@@ -38,7 +44,7 @@ variable "network_zone" {
 variable "instance_type" {
   type        = string
   description = "Type of instance to be used for all instances"
-  default     = "cx21"
+  default     = "cpx22"
 }
 
 variable "rancher_kubernetes_version" {

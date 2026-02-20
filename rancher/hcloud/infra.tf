@@ -37,7 +37,7 @@ resource "hcloud_ssh_key" "quickstart_ssh_key" {
 # HCloud Instance for creating a single node RKE cluster and installing the Rancher server
 resource "hcloud_server" "rancher_server" {
   name        = "${var.prefix}-rancher-server"
-  image       = "ubuntu-20.04"
+  image       = var.hcloud_image
   server_type = var.instance_type
   location    = var.hcloud_location
   ssh_keys    = [hcloud_ssh_key.quickstart_ssh_key.id]
@@ -90,7 +90,7 @@ module "rancher_common" {
 # HCloud instance for creating a single node workload cluster
 resource "hcloud_server" "quickstart_node" {
   name        = "${var.prefix}-worker"
-  image       = "ubuntu-20.04"
+  image       = var.hcloud_image
   server_type = var.instance_type
   location    = var.hcloud_location
   ssh_keys    = [hcloud_ssh_key.quickstart_ssh_key.id]
